@@ -150,6 +150,18 @@ The inference time in self-training is sometimes very slow, and we are working t
 
 We do not apply "accelerate" in self-training.
 
+# Publication
+```
+@inproceedings{ta2025self,
+  title={Self-training from Self-memory in Data-to-text Generation},
+  author={Ta, Hoang-Thang},
+  booktitle={International Symposium on Information and Communication Technology},
+  pages={467--477},
+  year={2025},
+  organization={Springer}
+}
+```
+
 # Author Information
 If you have any questions, please open issues or contact:
 * tahoangthang@gmail.com
