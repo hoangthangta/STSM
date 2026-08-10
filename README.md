@@ -1,7 +1,7 @@
 # Introduction
 [![transformers](https://img.shields.io/badge/Transformers-orange)](https://github.com/huggingface/transformers)
 
-This is a repo for our paper ["Self-training from Self-memory in Data-to-text Generation"](https://arxiv.org/abs/2401.10567) (accepted at SoICT 2025). We test our self-training models over two datasets, DART and E2E NLG. 
+This is a repo for our paper ["Self-training from Self-memory in Data-to-text Generation"](https://arxiv.org/abs/2401.10567) (accepted at SoICT 2025). We test our self-training models over two datasets, DART and E2E NLG. Our publication version can be found at https://link.springer.com/chapter/10.1007/978-981-92-2590-3_38.
 
 If you want to check examples of other NLG datasets, see https://quest.ms.mff.cuni.cz/nlg/tabgenie.
 
